@@ -1,0 +1,12 @@
+# data and results stay on the server
+data/
+processed_v*/
+tools/
+*.h5ad
+*.h5
+*.rds
+*.loom
+# notebook and editor clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
