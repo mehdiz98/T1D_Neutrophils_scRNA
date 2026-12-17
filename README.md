@@ -112,8 +112,7 @@ sample series or the handling score as covariate.
 
 ## How to run
 
-- Project folder `~/KULeuven` on the analysis server (set as `PROJECT_DIR` at the top of each notebook). Raw BD output in
-  `data/Kids/` and `data/Adults/`.
+
 - Conda environment **`t1d_neutro`**: Python kernel, and the **R (t1d_neutro)** kernel for `03b`, `05b` and `06b`.
 - Run in number order. 01–06 run once per sample; 10a–10c read the round-1 objects in `processed_v2/`; all `_v3`
   notebooks read and write `processed_v3/`.
